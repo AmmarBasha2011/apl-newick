@@ -1,20 +1,20 @@
 {
-  "name": "newick",
-  "package": "newick",
-  "version": "1.0.0",
-  "title": "مكتبة newick — مكتبة newick للغة APL للغة APL",
-  "description": "مكتبة newick للغة APL. كلمات عربية للغة APL تلف حزمة newick.",
-  "entry": "newick_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "newick"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "newick"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-newick"
+ "name": "newick",
+ "package": "newick",
+ "version": "1.0.0",
+ "title": "مكتبة newick للغة APL",
+ "description": "مكتبة newick للغة APL. كلمات عربية للغة APL تلف حزمة newick.",
+ "entry": "newick_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "newick"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "newick"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-newick"
 }
