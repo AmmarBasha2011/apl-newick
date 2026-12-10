@@ -3,7 +3,7 @@
  "package": "newick",
  "version": "1.0.0",
  "title": "مكتبة newick للغة APL",
- "description": "مكتبة newick للغة APL. كلمات عربية للغة APL تلف حزمة newick.",
+ "description": "قراءة صيغة Newick الشجرية وكتابتها بأسماء عربية: التحميل والتحقق.",
  "entry": "newick_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
