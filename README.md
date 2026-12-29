@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة newick للغة APL
 
 مكتبة newick للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `newick`.
